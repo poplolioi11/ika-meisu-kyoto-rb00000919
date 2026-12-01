@@ -1,0 +1,49 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Cite the archived release and identify the source canvas and column.",
+  "type": "dataset",
+  "title": "醫家名數（京都大學藏本）轉錄 / Ika meisū (Numerical Categories in Medicine): Transcription",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "version": "0.1.0",
+  "date-released": "2026-12-02",
+  "repository-code": "https://github.com/poplolioi11/ika-meisu-kyoto-rb00000919",
+  "url": "https://github.com/poplolioi11/ika-meisu-kyoto-rb00000919",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "History of Medicine",
+    "醫學史",
+    "History of Japanese Medicine",
+    "日本醫學史",
+    "Medical Terminology",
+    "醫學術語",
+    "Medical Reference Works",
+    "醫學參考書",
+    "Medical Classics",
+    "醫學典籍",
+    "Medical Education",
+    "醫學教育",
+    "Classification of Knowledge",
+    "知識分類",
+    "Classical Chinese",
+    "漢文",
+    "Kanbun Kundoku",
+    "漢文訓讀",
+    "Katakana",
+    "片假名",
+    "Edo Period",
+    "江戶時代",
+    "Osaka",
+    "大阪",
+    "Ika meisū",
+    "醫家名數",
+    "医家名数",
+    "草野益翁"
+  ],
+  "doi": "10.5281/zenodo.24728317"
+}
